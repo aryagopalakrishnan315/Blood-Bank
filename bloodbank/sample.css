@@ -1,0 +1,133 @@
+body {
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+}
+        .container {
+            display: flex;
+            height: 100vh;
+            background-color: #f4f4f4;
+        } .sidebar {
+            width: 200px;
+            background-color: #ffc080;
+            color: #fff;
+            padding: 30px;
+        }
+
+.sidebar ul {
+            list-style: none;
+            padding: 10px;
+            margin: 0;
+        }
+
+.sidebar li {
+            margin-bottom: 20px;
+        }
+    .sidebar li a {
+            display: flex;
+            align-items: center;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: serif;
+        }
+
+.sidebar li a:hover {
+            background-color: #ffA07A;
+        }
+
+.sidebar i {
+            margin-right: 10px;
+        }
+
+        
+.main {
+            flex: 1;
+            padding: 20px;
+        }
+
+.header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            background-color: #f00;
+            color: #fff;
+            padding: 10px;
+        }
+
+.header .title {
+            font-size: 30px;
+            font-weight: bold;
+            font-family: serif;
+            color: ghostwhite;
+        }
+
+.header .logout {
+            display: flex;
+            align-items: center;
+            cursor: pointer; 
+            font-size: 15px;
+            font-family: monospace;
+            color: palevioletred;
+            text-decoration: none;
+        }
+.header .logout :hover{
+    color: white;
+}
+.header .logout i {
+            margin-left: 10px;
+            color:floralwhite;
+        }
+
+.content {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+.card {
+            background-color: ghostwhite;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            width: 80px;
+            text-align: center;
+        }
+.card .grp {
+            font-family: sans-serif;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+.card .icon {
+            font-size: 30px;
+            color: #f00;
+            margin-bottom: 10px;
+        }
+.card .value {
+            font-size: 20px;
+        }
+ .card1{
+            background-color:lightcyan ;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            width: 200px;
+            text-align: center;
+        }
+.card1 .grp{
+    font-family:cursive;
+    font-weight: bold;
+    margin-bottom: 10px;
+}        
+.card1 .icons{
+    font-size: 30px;
+    color:blue;
+}
+.card1 .value{
+    font-size: 20px;
+}

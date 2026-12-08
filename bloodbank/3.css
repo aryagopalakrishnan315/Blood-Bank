@@ -1,0 +1,67 @@
+body {
+    background-image: url(bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 80%;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid coral;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.lcol{
+    width: 50%;
+    background-color: #f0f0f0;
+    padding: 20px;
+}
+.rcol{
+    width: 50%;
+    background-color: #ffffff;
+    padding: 20px;
+}
+.eligibility .ineligibility {
+    margin-bottom: 20px;
+}
+.additional{
+    display: flex;
+    width: 50%;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px double indianred;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 1.5);
+}
+h1{
+    color: red;
+    font-size: 50px;
+    font-family: serif;
+}
+h2 {
+    color: black;
+    font-size: 30px;
+    text-shadow: 3px 2px lightgrey;
+    font-style: italic;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 10px;
+    margin-left: 20px;
+    color: lightslategray;
+    font-size: 20px;
+}
+img{
+    width: 30%;
+    height: 30%;
+    position: relative;
+}

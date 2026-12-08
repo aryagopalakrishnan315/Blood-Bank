@@ -1,0 +1,44 @@
+
+
+h1{
+	text-align: center;
+	font-size: 50px;
+	font-family: serif;
+	color: red;
+}
+h3{
+	font-size: 24px;
+	font-style: italic;
+}
+.container {
+	width: 80%;
+	margin: 40px auto;
+	background-color: #fff;
+	padding: 20px;
+	border-radius: 5px;
+	border: 1px solid coral;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.steps {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.step {
+	width: 30%;
+	margin: 20px;
+	padding: 20px;
+	border: 1px solid indianred;
+	border-radius: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.step h2 {
+	color: slategrey;
+}
+
+.step p {
+	color: #666;
+}

@@ -1,0 +1,39 @@
+.donor-dashboard{
+  width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px blue;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 1.0);
+  background-color:whitesmoke;
+  
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.donor-info {
+  width: 40%;
+}
+
+.donation-history {
+  width: 60%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+th {
+  background-color: lightsalmon;
+}
